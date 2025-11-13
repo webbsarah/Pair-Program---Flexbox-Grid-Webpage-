@@ -1,0 +1,53 @@
+* {
+    background-color: antiquewhite;
+
+}
+
+@font-face {
+    font-family: 'eagle-lake-regular'; /*a name to be used later*/
+    src: url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap'); /*URL to font*/
+}
+
+h1{
+    display:grid;
+        color: #8c6045;
+        font-size: 50px;
+        font-family: "Eagle Lake", serif;
+        font-weight: 100;
+        font-style: normal;
+        
+        justify-content: center;
+        }
+
+
+.roast-selection{
+    display:grid;
+
+        color: #8c6045;
+        font-size: 20px;
+        font-family: "Eagle Lake", serif;
+        font-weight: 100;
+        font-style: normal;
+        border-style: dashed;
+
+        justify-content: space-around;
+
+}
+
+.roasts {
+    display:flex;    
+        color:rgb(80, 159, 171);
+          justify-content: space-between;
+    display: flex;
+
+
+}
+
+.sweets {
+    display:flex;
+        color:rgb(80, 159, 171);
+        justify-content: space-between;
+        align-content: center;
+        align-items: center;
+
+}
